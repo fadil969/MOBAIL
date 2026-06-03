@@ -1,0 +1,54 @@
+name: pjbl_backend
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.2
+
+  # Utilities
+  shared_preferences: ^2.3.2
+  intl: ^0.19.0
+  cached_network_image: ^3.4.1
+  supabase_flutter: ^2.0.0
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - gambar/
+    - gambar/Home/
+    - gambar/icon/
+    - gambar/Border/
+    - gambar/Border/border__papua/
+    - gambar/Border/border_basic_learner/
+    - gambar/Border/border_java_badge/
+    - gambar/Border/border_kalimantan_badge/
+    - gambar/Border/border_language_scholar/
+    - gambar/Border/border_nusantara_bronze/
+    - gambar/Border/border_nusantara_gold/
+    - gambar/Border/border_nusantara_silver/
+    - gambar/Border/border_quiz_explorer/
+    - gambar/Border/border_sulawesi/
+    - gambar/Border/border_sumatera_badge/
+    - gambar/Border/border_top1leaderboard/
